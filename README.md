@@ -94,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0342-power-of-four](https://github.com/Rahul-Madesh/DSA/tree/master/0342-power-of-four) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Rahul-Madesh/DSA/tree/master/3483-unique-3-digit-even-numbers) |
 ## Enumeration
 |  |
@@ -106,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/Rahul-Madesh/DSA/tree/master/0009-palindrome-number) |
 | [0258-add-digits](https://github.com/Rahul-Madesh/DSA/tree/master/0258-add-digits) |
 | [0292-nim-game](https://github.com/Rahul-Madesh/DSA/tree/master/0292-nim-game) |
+| [0342-power-of-four](https://github.com/Rahul-Madesh/DSA/tree/master/0342-power-of-four) |
 | [0836-rectangle-overlap](https://github.com/Rahul-Madesh/DSA/tree/master/0836-rectangle-overlap) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Rahul-Madesh/DSA/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1323-maximum-69-number](https://github.com/Rahul-Madesh/DSA/tree/master/1323-maximum-69-number) |
@@ -207,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0342-power-of-four](https://github.com/Rahul-Madesh/DSA/tree/master/0342-power-of-four) |
 | [0476-number-complement](https://github.com/Rahul-Madesh/DSA/tree/master/0476-number-complement) |
 ## Linked List
 |  |
