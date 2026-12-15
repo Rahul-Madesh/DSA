@@ -114,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/Rahul-Madesh/DSA/tree/master/0009-palindrome-number) |
+| [0069-sqrtx](https://github.com/Rahul-Madesh/DSA/tree/master/0069-sqrtx) |
 | [0258-add-digits](https://github.com/Rahul-Madesh/DSA/tree/master/0258-add-digits) |
 | [0292-nim-game](https://github.com/Rahul-Madesh/DSA/tree/master/0292-nim-game) |
 | [0342-power-of-four](https://github.com/Rahul-Madesh/DSA/tree/master/0342-power-of-four) |
@@ -149,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/Rahul-Madesh/DSA/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/Rahul-Madesh/DSA/tree/master/0069-sqrtx) |
 | [0209-minimum-size-subarray-sum](https://github.com/Rahul-Madesh/DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0367-valid-perfect-square](https://github.com/Rahul-Madesh/DSA/tree/master/0367-valid-perfect-square) |
 | [0704-binary-search](https://github.com/Rahul-Madesh/DSA/tree/master/0704-binary-search) |
@@ -301,4 +303,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/Rahul-Madesh/DSA/tree/master/0100-same-tree) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/Rahul-Madesh/DSA/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
