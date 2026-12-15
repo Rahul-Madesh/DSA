@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/Rahul-Madesh/DSA/tree/master/0100-same-tree) |
+| [1992-find-all-groups-of-farmland](https://github.com/Rahul-Madesh/DSA/tree/master/1992-find-all-groups-of-farmland) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Rahul-Madesh/DSA/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Binary Tree
 |  |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Rahul-Madesh/DSA/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1748-sum-of-unique-elements](https://github.com/Rahul-Madesh/DSA/tree/master/1748-sum-of-unique-elements) |
 | [1861-rotating-the-box](https://github.com/Rahul-Madesh/DSA/tree/master/1861-rotating-the-box) |
+| [1992-find-all-groups-of-farmland](https://github.com/Rahul-Madesh/DSA/tree/master/1992-find-all-groups-of-farmland) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Rahul-Madesh/DSA/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2256-minimum-average-difference](https://github.com/Rahul-Madesh/DSA/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/Rahul-Madesh/DSA/tree/master/2295-replace-elements-in-an-array) |
@@ -179,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0835-image-overlap](https://github.com/Rahul-Madesh/DSA/tree/master/0835-image-overlap) |
 | [1861-rotating-the-box](https://github.com/Rahul-Madesh/DSA/tree/master/1861-rotating-the-box) |
+| [1992-find-all-groups-of-farmland](https://github.com/Rahul-Madesh/DSA/tree/master/1992-find-all-groups-of-farmland) |
 ## Geometry
 |  |
 | ------- |
@@ -303,6 +306,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/Rahul-Madesh/DSA/tree/master/0100-same-tree) |
+| [1992-find-all-groups-of-farmland](https://github.com/Rahul-Madesh/DSA/tree/master/1992-find-all-groups-of-farmland) |
 ## Newton's Method
 |  |
 | ------- |
