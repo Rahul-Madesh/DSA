@@ -125,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/Rahul-Madesh/DSA/tree/master/0258-add-digits) |
 | [0292-nim-game](https://github.com/Rahul-Madesh/DSA/tree/master/0292-nim-game) |
 | [0342-power-of-four](https://github.com/Rahul-Madesh/DSA/tree/master/0342-power-of-four) |
+| [0357-count-numbers-with-unique-digits](https://github.com/Rahul-Madesh/DSA/tree/master/0357-count-numbers-with-unique-digits) |
 | [0367-valid-perfect-square](https://github.com/Rahul-Madesh/DSA/tree/master/0367-valid-perfect-square) |
 | [0477-total-hamming-distance](https://github.com/Rahul-Madesh/DSA/tree/master/0477-total-hamming-distance) |
 | [0836-rectangle-overlap](https://github.com/Rahul-Madesh/DSA/tree/master/0836-rectangle-overlap) |
@@ -173,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/Rahul-Madesh/DSA/tree/master/0032-longest-valid-parentheses) |
 | [0053-maximum-subarray](https://github.com/Rahul-Madesh/DSA/tree/master/0053-maximum-subarray) |
 | [0300-longest-increasing-subsequence](https://github.com/Rahul-Madesh/DSA/tree/master/0300-longest-increasing-subsequence) |
+| [0357-count-numbers-with-unique-digits](https://github.com/Rahul-Madesh/DSA/tree/master/0357-count-numbers-with-unique-digits) |
 | [0678-valid-parenthesis-string](https://github.com/Rahul-Madesh/DSA/tree/master/0678-valid-parenthesis-string) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Rahul-Madesh/DSA/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Rahul-Madesh/DSA/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
@@ -332,6 +334,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0039-combination-sum](https://github.com/Rahul-Madesh/DSA/tree/master/0039-combination-sum) |
 | [0078-subsets](https://github.com/Rahul-Madesh/DSA/tree/master/0078-subsets) |
+| [0357-count-numbers-with-unique-digits](https://github.com/Rahul-Madesh/DSA/tree/master/0357-count-numbers-with-unique-digits) |
 ## Longest Increasing Subsequence
 |  |
 | ------- |
