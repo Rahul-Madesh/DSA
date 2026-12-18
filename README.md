@@ -123,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0009-palindrome-number](https://github.com/Rahul-Madesh/DSA/tree/master/0009-palindrome-number) |
 | [0069-sqrtx](https://github.com/Rahul-Madesh/DSA/tree/master/0069-sqrtx) |
+| [0070-climbing-stairs](https://github.com/Rahul-Madesh/DSA/tree/master/0070-climbing-stairs) |
 | [0258-add-digits](https://github.com/Rahul-Madesh/DSA/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/Rahul-Madesh/DSA/tree/master/0263-ugly-number) |
 | [0292-nim-game](https://github.com/Rahul-Madesh/DSA/tree/master/0292-nim-game) |
@@ -176,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/Rahul-Madesh/DSA/tree/master/0032-longest-valid-parentheses) |
 | [0053-maximum-subarray](https://github.com/Rahul-Madesh/DSA/tree/master/0053-maximum-subarray) |
+| [0070-climbing-stairs](https://github.com/Rahul-Madesh/DSA/tree/master/0070-climbing-stairs) |
 | [0300-longest-increasing-subsequence](https://github.com/Rahul-Madesh/DSA/tree/master/0300-longest-increasing-subsequence) |
 | [0357-count-numbers-with-unique-digits](https://github.com/Rahul-Madesh/DSA/tree/master/0357-count-numbers-with-unique-digits) |
 | [0678-valid-parenthesis-string](https://github.com/Rahul-Madesh/DSA/tree/master/0678-valid-parenthesis-string) |
@@ -343,4 +345,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/Rahul-Madesh/DSA/tree/master/0300-longest-increasing-subsequence) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/Rahul-Madesh/DSA/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
