@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/Rahul-Madesh/DSA/tree/master/0100-same-tree) |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/Rahul-Madesh/DSA/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1992-find-all-groups-of-farmland](https://github.com/Rahul-Madesh/DSA/tree/master/1992-find-all-groups-of-farmland) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Rahul-Madesh/DSA/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Binary Tree
@@ -350,6 +351,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/Rahul-Madesh/DSA/tree/master/0100-same-tree) |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/Rahul-Madesh/DSA/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1992-find-all-groups-of-farmland](https://github.com/Rahul-Madesh/DSA/tree/master/1992-find-all-groups-of-farmland) |
 ## Newton's Method
 |  |
@@ -382,4 +384,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/Rahul-Madesh/DSA/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [2104-sum-of-subarray-ranges](https://github.com/Rahul-Madesh/DSA/tree/master/2104-sum-of-subarray-ranges) |
+## Union-Find
+|  |
+| ------- |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/Rahul-Madesh/DSA/tree/master/1319-number-of-operations-to-make-network-connected) |
+## Graph Theory
+|  |
+| ------- |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/Rahul-Madesh/DSA/tree/master/1319-number-of-operations-to-make-network-connected) |
 <!---LeetCode Topics End-->
