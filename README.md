@@ -141,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/Rahul-Madesh/DSA/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/Rahul-Madesh/DSA/tree/master/0263-ugly-number) |
 | [0292-nim-game](https://github.com/Rahul-Madesh/DSA/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/Rahul-Madesh/DSA/tree/master/0319-bulb-switcher) |
 | [0342-power-of-four](https://github.com/Rahul-Madesh/DSA/tree/master/0342-power-of-four) |
 | [0357-count-numbers-with-unique-digits](https://github.com/Rahul-Madesh/DSA/tree/master/0357-count-numbers-with-unique-digits) |
 | [0367-valid-perfect-square](https://github.com/Rahul-Madesh/DSA/tree/master/0367-valid-perfect-square) |
@@ -157,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/Rahul-Madesh/DSA/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/Rahul-Madesh/DSA/tree/master/0319-bulb-switcher) |
 ## Minimax
 |  |
 | ------- |
