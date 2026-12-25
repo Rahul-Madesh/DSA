@@ -206,6 +206,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/Rahul-Madesh/DSA/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/Rahul-Madesh/DSA/tree/master/0070-climbing-stairs) |
 | [0300-longest-increasing-subsequence](https://github.com/Rahul-Madesh/DSA/tree/master/0300-longest-increasing-subsequence) |
+| [0338-counting-bits](https://github.com/Rahul-Madesh/DSA/tree/master/0338-counting-bits) |
 | [0357-count-numbers-with-unique-digits](https://github.com/Rahul-Madesh/DSA/tree/master/0357-count-numbers-with-unique-digits) |
 | [0678-valid-parenthesis-string](https://github.com/Rahul-Madesh/DSA/tree/master/0678-valid-parenthesis-string) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Rahul-Madesh/DSA/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
@@ -287,6 +288,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0137-single-number-ii](https://github.com/Rahul-Madesh/DSA/tree/master/0137-single-number-ii) |
 | [0191-number-of-1-bits](https://github.com/Rahul-Madesh/DSA/tree/master/0191-number-of-1-bits) |
 | [0268-missing-number](https://github.com/Rahul-Madesh/DSA/tree/master/0268-missing-number) |
+| [0338-counting-bits](https://github.com/Rahul-Madesh/DSA/tree/master/0338-counting-bits) |
 | [0342-power-of-four](https://github.com/Rahul-Madesh/DSA/tree/master/0342-power-of-four) |
 | [0389-find-the-difference](https://github.com/Rahul-Madesh/DSA/tree/master/0389-find-the-difference) |
 | [0461-hamming-distance](https://github.com/Rahul-Madesh/DSA/tree/master/0461-hamming-distance) |
