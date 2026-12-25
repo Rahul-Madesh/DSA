@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/Rahul-Madesh/DSA/tree/master/0100-same-tree) |
+| [0672-bulb-switcher-ii](https://github.com/Rahul-Madesh/DSA/tree/master/0672-bulb-switcher-ii) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/Rahul-Madesh/DSA/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1992-find-all-groups-of-farmland](https://github.com/Rahul-Madesh/DSA/tree/master/1992-find-all-groups-of-farmland) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Rahul-Madesh/DSA/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
@@ -158,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0367-valid-perfect-square](https://github.com/Rahul-Madesh/DSA/tree/master/0367-valid-perfect-square) |
 | [0412-fizz-buzz](https://github.com/Rahul-Madesh/DSA/tree/master/0412-fizz-buzz) |
 | [0477-total-hamming-distance](https://github.com/Rahul-Madesh/DSA/tree/master/0477-total-hamming-distance) |
+| [0672-bulb-switcher-ii](https://github.com/Rahul-Madesh/DSA/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/Rahul-Madesh/DSA/tree/master/0836-rectangle-overlap) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Rahul-Madesh/DSA/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1323-maximum-69-number](https://github.com/Rahul-Madesh/DSA/tree/master/1323-maximum-69-number) |
@@ -297,6 +299,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0461-hamming-distance](https://github.com/Rahul-Madesh/DSA/tree/master/0461-hamming-distance) |
 | [0476-number-complement](https://github.com/Rahul-Madesh/DSA/tree/master/0476-number-complement) |
 | [0477-total-hamming-distance](https://github.com/Rahul-Madesh/DSA/tree/master/0477-total-hamming-distance) |
+| [0672-bulb-switcher-ii](https://github.com/Rahul-Madesh/DSA/tree/master/0672-bulb-switcher-ii) |
 ## Linked List
 |  |
 | ------- |
@@ -373,6 +376,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/Rahul-Madesh/DSA/tree/master/0100-same-tree) |
+| [0672-bulb-switcher-ii](https://github.com/Rahul-Madesh/DSA/tree/master/0672-bulb-switcher-ii) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/Rahul-Madesh/DSA/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1992-find-all-groups-of-farmland](https://github.com/Rahul-Madesh/DSA/tree/master/1992-find-all-groups-of-farmland) |
 ## Newton's Method
