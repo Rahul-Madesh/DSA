@@ -133,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0231-power-of-two](https://github.com/Rahul-Madesh/DSA/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/Rahul-Madesh/DSA/tree/master/0342-power-of-four) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Rahul-Madesh/DSA/tree/master/3483-unique-3-digit-even-numbers) |
 ## Enumeration
@@ -146,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/Rahul-Madesh/DSA/tree/master/0009-palindrome-number) |
 | [0069-sqrtx](https://github.com/Rahul-Madesh/DSA/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/Rahul-Madesh/DSA/tree/master/0070-climbing-stairs) |
+| [0231-power-of-two](https://github.com/Rahul-Madesh/DSA/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/Rahul-Madesh/DSA/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/Rahul-Madesh/DSA/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/Rahul-Madesh/DSA/tree/master/0268-missing-number) |
@@ -287,6 +289,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/Rahul-Madesh/DSA/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/Rahul-Madesh/DSA/tree/master/0137-single-number-ii) |
 | [0191-number-of-1-bits](https://github.com/Rahul-Madesh/DSA/tree/master/0191-number-of-1-bits) |
+| [0231-power-of-two](https://github.com/Rahul-Madesh/DSA/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Rahul-Madesh/DSA/tree/master/0268-missing-number) |
 | [0338-counting-bits](https://github.com/Rahul-Madesh/DSA/tree/master/0338-counting-bits) |
 | [0342-power-of-four](https://github.com/Rahul-Madesh/DSA/tree/master/0342-power-of-four) |
