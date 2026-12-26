@@ -167,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Rahul-Madesh/DSA/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1323-maximum-69-number](https://github.com/Rahul-Madesh/DSA/tree/master/1323-maximum-69-number) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/Rahul-Madesh/DSA/tree/master/1401-circle-and-rectangle-overlapping) |
+| [2651-calculate-delayed-arrival-time](https://github.com/Rahul-Madesh/DSA/tree/master/2651-calculate-delayed-arrival-time) |
 | [3360-stone-removal-game](https://github.com/Rahul-Madesh/DSA/tree/master/3360-stone-removal-game) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Rahul-Madesh/DSA/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Rahul-Madesh/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
