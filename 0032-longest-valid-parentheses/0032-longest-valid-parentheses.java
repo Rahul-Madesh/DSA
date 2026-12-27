@@ -1,23 +1,22 @@
 class Solution {
     public int longestValidParentheses(String s) {
-        int res=0;
-        Stack<Integer> stack = new Stack<>();
-        stack.push(-1);
+        int ln = 0;
+        Stack<Integer> st = new Stack<>();
+        st.push(-1);
         for(int i=0;i<s.length();i++){
             if(s.charAt(i)=='('){
-                stack.push(i);
+                st.push(i);
             }
             else{
-                stack.pop();
-                if(stack.isEmpty()){
-                    stack.push(i);
+                st.pop();
+                if(st.isEmpty()){
+                    st.push(i);
                 }
                 else{
-                    res = Math.max(res, i-stack.peek());
+                    ln = Math.max(ln,i-st.peek());
                 }
             }
-
         }
-        return res;
+        return ln;
     }
 }
