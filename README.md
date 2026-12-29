@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1844-replace-all-digits-with-characters](https://github.com/Rahul-Madesh/DSA/tree/master/1844-replace-all-digits-with-characters) |
 | [2301-match-substring-after-replacement](https://github.com/Rahul-Madesh/DSA/tree/master/2301-match-substring-after-replacement) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Rahul-Madesh/DSA/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
+| [2864-maximum-odd-binary-number](https://github.com/Rahul-Madesh/DSA/tree/master/2864-maximum-odd-binary-number) |
 | [3498-reverse-degree-of-a-string](https://github.com/Rahul-Madesh/DSA/tree/master/3498-reverse-degree-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Rahul-Madesh/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Rahul-Madesh/DSA/tree/master/3884-first-matching-character-from-both-ends) |
@@ -171,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1323-maximum-69-number](https://github.com/Rahul-Madesh/DSA/tree/master/1323-maximum-69-number) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/Rahul-Madesh/DSA/tree/master/1401-circle-and-rectangle-overlapping) |
 | [2651-calculate-delayed-arrival-time](https://github.com/Rahul-Madesh/DSA/tree/master/2651-calculate-delayed-arrival-time) |
+| [2864-maximum-odd-binary-number](https://github.com/Rahul-Madesh/DSA/tree/master/2864-maximum-odd-binary-number) |
 | [3360-stone-removal-game](https://github.com/Rahul-Madesh/DSA/tree/master/3360-stone-removal-game) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Rahul-Madesh/DSA/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Rahul-Madesh/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -237,6 +239,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1509-minimum-difference-between-largest-and-smallest-value-in-three-moves](https://github.com/Rahul-Madesh/DSA/tree/master/1509-minimum-difference-between-largest-and-smallest-value-in-three-moves) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Rahul-Madesh/DSA/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Rahul-Madesh/DSA/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [2864-maximum-odd-binary-number](https://github.com/Rahul-Madesh/DSA/tree/master/2864-maximum-odd-binary-number) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Rahul-Madesh/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Rahul-Madesh/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Matrix
