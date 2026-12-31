@@ -440,4 +440,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/Rahul-Madesh/DSA/tree/master/1319-number-of-operations-to-make-network-connected) |
+| [1791-find-center-of-star-graph](https://github.com/Rahul-Madesh/DSA/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
