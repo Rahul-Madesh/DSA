@@ -208,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/Rahul-Madesh/DSA/tree/master/0069-sqrtx) |
 | [0209-minimum-size-subarray-sum](https://github.com/Rahul-Madesh/DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/Rahul-Madesh/DSA/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/Rahul-Madesh/DSA/tree/master/0278-first-bad-version) |
 | [0300-longest-increasing-subsequence](https://github.com/Rahul-Madesh/DSA/tree/master/0300-longest-increasing-subsequence) |
 | [0367-valid-perfect-square](https://github.com/Rahul-Madesh/DSA/tree/master/0367-valid-perfect-square) |
 | [0704-binary-search](https://github.com/Rahul-Madesh/DSA/tree/master/0704-binary-search) |
@@ -441,4 +442,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/Rahul-Madesh/DSA/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1791-find-center-of-star-graph](https://github.com/Rahul-Madesh/DSA/tree/master/1791-find-center-of-star-graph) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Rahul-Madesh/DSA/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
